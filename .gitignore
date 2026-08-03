@@ -1,0 +1,15 @@
+# Środowisko
+.env
+.env.local
+.env.production
+
+# Zależności
+node_modules/
+
+# Logi systemu
+*.log
+npm-debug.log*
+
+# System
+.DS_Store
+Thumbs.db
